@@ -1,8 +1,8 @@
 {
-  "version_code": 64,
-  "version_name": "0.39.0",
+  "version_code": 65,
+  "version_name": "0.39.1",
   "native_code": 2,
   "apk_url": "https://mythtower.aze-apps.de/mythtower.apk",
-  "pck_url": "https://mythtower.aze-apps.de/pck/content-v64.pck",
-  "pck_sha256": "e1a8f1b2bfe3f0d9e972e570716ac63b337c5c4fd3dcff026ae2ebf7f770466b"
+  "pck_url": "https://mythtower.aze-apps.de/pck/content-v65.pck",
+  "pck_sha256": "7cf1fbaac88e23f9ecc51ff9e67d4de45bedddfb314af525b40af2bd6725caf5"
 }
